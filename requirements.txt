@@ -1,7 +1,7 @@
 fastapi>=0.99.1
 loguru>=0.7.2
 python-dotenv>=1.0.0
-uvicorn[standard]>=0.22.0
+uvicorn[standard]>=0.45.0
 # RAG / LangChain
 langchain>=0.3.0
 langchain-core>=0.3.0
